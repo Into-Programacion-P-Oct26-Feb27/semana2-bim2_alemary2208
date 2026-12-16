@@ -33,6 +33,10 @@ public class Ejemplo011 {
         boolean[] arreglo5 = new boolean[5];
         
         int tamanio = arreglo1.length;
+        /*el .length hace que la variable valga lo mismo que el ultimo elemento de 
+        la variable donde se declaro el numero de elementos en arreglos unidimensionales
+        */
+        
         System.out.printf("%d\n", tamanio);
     }
 
