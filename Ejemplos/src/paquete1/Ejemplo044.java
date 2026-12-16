@@ -33,9 +33,13 @@ public class Ejemplo044 {
         for (int i = 0; i < arreglo1.length; i++) {
             System.out.println("Ingrese un valor por favor:");
             valor = entrada.nextInt();
-            arreglo1[i] = valor;
-        }
 
+            if (valor >= 18 && valor <= 60) {
+                arreglo1[i] = valor;
+            } else {
+                arreglo1[i] = 17;
+            }
+        }
         for (int i = 0; i < arreglo1.length; i++) {
             suma = suma + arreglo1[i];
             acumulador = String.format("%sSubíndice o Índice %d, "
