@@ -31,7 +31,7 @@ public class Ejemplo044 {
         // arreglo1[2] = 1000;
         int valor;
         for (int i = 0; i < arreglo1.length; i++) {
-            System.out.println("Ingrese un valor por favor:");
+            System.out.println("Ingrese un valor por favor entre el 18 y 60, sino se pondra automaticamente 17:");
             valor = entrada.nextInt();
 
             if (valor >= 18 && valor <= 60) {
