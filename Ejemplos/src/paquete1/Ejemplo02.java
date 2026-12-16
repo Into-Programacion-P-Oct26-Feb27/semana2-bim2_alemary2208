@@ -24,18 +24,27 @@ public class Ejemplo02 {
         System.out.println(arreglo1[2]);
         System.out.println(arreglo1[3]);
         System.out.println(arreglo1[4]);
-        
+
         // arreglo de tipo double
         double[] arreglo2 = new double[5];
         System.out.println(arreglo2[0]);
-        
+
         // arreglo de tipo String
         String[] arreglo4 = new String[5];
         System.out.println(arreglo4[0]);
-        
+
         // arreglo de tipo boleano
         boolean[] arreglo5 = new boolean[5];
         System.out.println(arreglo5[0]);
+
+        for (int i = 0; i < 5; i = i + 1) {
+            System.out.println("Posición " + i + ": "
+                    + arreglo1[i] + " | "
+                    + arreglo2[i] + " | "
+                    + arreglo4[i] + " | "
+                    + arreglo5[i]);
+        }
+
     }
 
 }
