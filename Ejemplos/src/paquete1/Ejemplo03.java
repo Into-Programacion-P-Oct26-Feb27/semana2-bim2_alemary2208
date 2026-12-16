@@ -19,19 +19,29 @@ public class Ejemplo03 {
 
         // arreglo de tipo entero
         int[] arreglo1 = new int[5];
-        
+
         // arreglo de tipo entero
         int[] arreglo2;
         arreglo2 = new int[5];
-        
+
         // arreglo de tipo entero
         int[] arreglo3 = {5, 10, 15, 20, 25}; // sin new
-        
+
         // arreglo de doubles - 3 elementos
         double[] arreglo4 = {5.1, 10.2, 15.2}; // sin new
-        
+
         // arreglo de cadenas - 4 elementos
         String[] arreglo5 = {"Loja", "Quito", "Zamora", "Machala"};
+
+        for (int i = 0; i < 5; i = i + 1) {
+            System.out.printf("Posición %d: %d | %.2f | %s | %b\n",
+                    i,
+                    arreglo1[i],
+                    arreglo2[i],
+                    arreglo4[i],
+                    arreglo5[i]);
+        }
+
     }
 
 }
