@@ -19,6 +19,7 @@ public class Ejemplo11 {
         // Se declara un arreglo de tipo double, llamado promedios
         double [] promediosMateria1 = {8.1, 9, 9.5, 10, 9.9};
         double[] promediosMateria2 = {7.9, 9.2, 9.7, 9.8, 9.7};
+        double[] promediosMateria3 = {5.9, 8.2, 5.7, 8.8, 7.7};
         String[] estudiantes = {"Luis", "Ana", "Mónica", "José", "Juan"};
               // promedioFinales = {8.0, 0.0, 0.0, 0.0, 0.0}
         double[] promediosFinales = new double[5];
@@ -33,9 +34,9 @@ public class Ejemplo11 {
         for (int i = 0; i < promediosFinales.length; i++) {
             // se suma el valor de la posición i del arreglo 
             // promediosMateria1 y promediosMateria2
-            sumaNotas = promediosMateria1[i] + promediosMateria2[i];
+            sumaNotas = promediosMateria1[i] + promediosMateria2[i] + promediosMateria3[i];
             // se obtiene el promedio de la suma de las notas
-            promedio = sumaNotas / 2;
+            promedio = sumaNotas / 3;
             // se asigna a la posición i del arreglo promediosFinales
             promediosFinales[i] = promedio;
         }
