@@ -46,3 +46,4 @@ public class Ejemplo09 {
     }
 
 }
+//toUpperCase hace que independiente de la cadena se ponga con mayusculas
